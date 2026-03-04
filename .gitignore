@@ -1,0 +1,23 @@
+# Ignore Node.js dependencies
+**/node_modules/
+
+# Ignore environment and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Ignore Flutter temporary files
+flutter_export_environment.sh
+*.flutter-plugins
+*.flutter-plugins-dependencies
+.dart_tool/
+.build/
+.packages
+pubspec.lock
+
+# Common system/editor files
+.DS_Store
+.idea/
+.vscode/
+*.log
